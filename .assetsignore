@@ -1,28 +1,17 @@
-# ===== Cloudflare 設定（アップロード不要）=====
-wrangler.jsonc
-.assetsignore
-_redirects
-
-# ===== リポジトリ管理ファイル =====
-.gitignore
-README.md
-LICENSE
-.github/
-
-# ===== 将来追加されうる機密ファイル =====
-.env
-.env.*
-.dev.vars
-*.key
-*.pem
-*.p12
-
-# ===== OS / エディタ =====
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# ===== 依存・ビルド成果物 =====
-node_modules/
-dist/
+# 配信するファイルのみを指定する。_headers は Wrangler が別途読み込む。
+# 個別記事を公開するときは、その記事の配信パスを追加する。
+/*
+!/index.html
+!/styles.css
+!/app.js
+!/robots.txt
+!/images/
+/images/*
+!/images/snow-wide.webp
+!/images/snow-tall.webp
+!/images/steam.webp
+!/images/after-rain.webp
+!/images/spring.webp
+!/images/summer.webp
+!/images/autumn.webp
+!/images/winter.webp

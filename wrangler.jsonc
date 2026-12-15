@@ -1,6 +1,19 @@
 {
   "name": "yukemuri-tabi",
   "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "upload_source_maps": false,
+  "observability": {
+    "enabled": false
+  },
+  "routes": [
+    {
+      "pattern": "spa.darkdragon.xwx.me",
+      "custom_domain": true
+    }
+  ],
   "assets": {
     "directory": "./"
   }
